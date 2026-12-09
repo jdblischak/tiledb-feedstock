@@ -12,4 +12,4 @@ test: native_and_emulated
 conda_forge_output_validation: False
 upload_on_branch: nightly-build
 azure:
-  project_id: fu
+  project_id: 836549eb-f74a-4986-a18f-7fbba6bbb5f0
